@@ -6,8 +6,9 @@ The game is one HTML file. All code, art and sound are inside it.
 
 ## Version
 
+- Version: **0.1**
 - File: `Aetherwild_Prism_v0.1.html`
-- Page title: **Aetherwild Prism Edition v5.4.5**
+- Page title: **Aetherwild Prism Edition v0.1**
 
 ## How to run it
 
