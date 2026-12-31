@@ -1,4 +1,4 @@
-"""Reassemble the offline game and optional sprite pack using Python 3."""
+"""Reassemble the offline game using Python 3."""
 import hashlib
 import shutil
 import zipfile
@@ -8,9 +8,7 @@ root = Path(__file__).resolve().parent
 out = root / "build"
 out.mkdir(exist_ok=True)
 version = (root / "VERSION").read_text().strip()
-game = out / f"Aetherwild_Prism_v{version}.html"
-sprites = out / f"Aetherwild_Sprites_v{version}.zip"
-preview = out / f"Aetherwild_Follower_Views_v{version}.png"
+game = out / f"Aetherwild_Pixel_Edition_v{version}.html"
 
 def digest(path):
     checksum = hashlib.sha256()
@@ -30,16 +28,11 @@ def assemble(path, prefix, expected):
         raise ValueError(f"Missing or damaged {prefix} files in dist")
     temp.replace(path)
 
-assemble(game, "game", "a514a1ba676e3732545c3ea172e7ad041616b107261d2f64c7d4d6dfa3fd7f93")
-assemble(sprites, "sprites", "722ce51498273a118bd8820d2e1f02b6b321f9bf3735399db6176a7f497d949c")
-shutil.copyfile(root / "preview.png", preview)
-with zipfile.ZipFile(sprites) as archive:
-    if archive.testzip() or sum(n.endswith(".png") for n in archive.namelist()) != 402:
-        raise ValueError("Invalid sprite library")
+assemble(game, "game", "db7645006b9ebe8ae4b55c4dbb88fddc43744a360b3139b58d0d6c99980194ce")
 packed = game.with_suffix(".zip")
 with zipfile.ZipFile(packed, "w", zipfile.ZIP_DEFLATED) as archive:
     archive.write(game, game.name)
-with (out / "SHA256SUMS.txt").open("w", encoding="ascii") as sums:
-    for path in [game, packed, sprites, preview]:
+with (out / "SHA256SUMS.txt").open("w", encoding="ascii", newline="\n") as sums:
+    for path in [game, packed]:
         print(digest(path), path.name, sep="  ", file=sums)
 print(f"Open {game} in your browser.")

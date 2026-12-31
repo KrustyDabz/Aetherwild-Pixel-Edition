@@ -1,19 +1,19 @@
-## Play v5.6.17
+## Play v5.7.13
 
-Download **Aetherwild_Prism_v5.6.17.html** and open it in your browser. For a smaller download, choose **Aetherwild_Prism_v5.6.17.zip** and extract the HTML first. Either option includes every follower. The source code archives require a build step.
+Download **Aetherwild_Pixel_Edition_v5.7.13.html** and open it in your browser. For a smaller download, choose **Aetherwild_Pixel_Edition_v5.7.13.zip** and extract the HTML first. Either option includes every follower.
 
 Before upgrading, use **Export Save** in your old game. Keep that backup and use **Import Save** in the new game.
 
-## What changed
+## What is in this build
 
-- Nebulastag (#194) now has one body and four legs in HD, pixel and thumbnail artwork.
+- Aetherwild Pixel Edition v5.7.13: 19 caves, Gilt Coil and the Battle Tower.
+- Explore the Astra Region, tame Aetherlings and collect 10 Emblems.
+- Your lead Aetherling follows you in eight directions and turns as you move. Use the separate mount button to switch travel modes.
+- Field Journal, Gallery, Export Save and Import Save are built in.
+- One HTML file. All code, art and sound are inside it.
 
-- All 201 Aetherlings follow you in eight directions, with dedicated back, profile and diagonal artwork. Leftward views mirror the corresponding rightward views.
-- Kindlamb and other starters have revised front poses and foot placement.
-- Companions turn as they follow your path. Use the separate mount button to switch travel modes.
+## Files
 
-## Optional files
-
-- **Aetherwild_Sprites_v5.6.17.zip** contains 201 base strips and 201 walking sheets, plus a species index. The eight-frame cycles cover 12,864 walking frames.
-- **Aetherwild_Follower_Views_v5.6.17.png** compares six species across all eight directions.
-- **SHA256SUMS.txt** lists checksums for the four downloads.
+- **Aetherwild_Pixel_Edition_v5.7.13.html** — the playable game.
+- **Aetherwild_Pixel_Edition_v5.7.13.zip** — the same HTML in a ZIP archive.
+- **SHA256SUMS.txt** — checksums for both downloads.
