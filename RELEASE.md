@@ -1,19 +1,14 @@
-## Play v5.7.13
+## Play v5.7.23
 
-Download **Aetherwild_Pixel_Edition_v5.7.13.html** and open it in your browser. For a smaller download, choose **Aetherwild_Pixel_Edition_v5.7.13.zip** and extract the HTML first. Either option includes every follower.
+Download **Aetherwild_Pixel_Edition_v5.7.23.html** and open it in a desktop browser. For a smaller download, choose the ZIP and extract it first. All artwork and audio are included.
 
-Before upgrading, use **Export Save** in your old game. Keep that backup and use **Import Save** in the new game.
+**Keep your progress.** Use **Export Save** in your previous version, keep the backup, then choose **Import Save** in v5.7.23.
 
-## What is in this build
+## Riding and flying
 
-- Aetherwild Pixel Edition v5.7.13: 19 caves, Gilt Coil and the Battle Tower.
-- Explore the Astra Region, tame Aetherlings and collect 10 Emblems.
-- Your lead Aetherling follows you in eight directions and turns as you move. Use the separate mount button to switch travel modes.
-- Field Journal, Gallery, Export Save and Import Save are built in.
-- One HTML file. All code, art and sound are inside it.
+- Press **V** on a route to choose a travel mode and an eligible partner.
+- Both trainers now have custom mounted artwork for all 201 Aetherlings.
+- Four-frame movement cycles include galloping, hopping, crawling, floating and flapping. Ground movement follows travel speed, and wingbeats continue while hovering.
+- Five illustrated angles plus mirrored views cover eight directions. The mount menu previews the animations.
 
-## Files
-
-- **Aetherwild_Pixel_Edition_v5.7.13.html** — the playable game.
-- **Aetherwild_Pixel_Edition_v5.7.13.zip** — the same HTML in a ZIP archive.
-- **SHA256SUMS.txt** — checksums for both downloads.
+The standalone HTML is about 156 MB. The first load can take a little longer. SHA256SUMS.txt contains checksums for both downloads.

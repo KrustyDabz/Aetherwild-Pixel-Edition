@@ -28,7 +28,7 @@ def assemble(path, prefix, expected):
         raise ValueError(f"Missing or damaged {prefix} files in dist")
     temp.replace(path)
 
-assemble(game, "game", "db7645006b9ebe8ae4b55c4dbb88fddc43744a360b3139b58d0d6c99980194ce")
+assemble(game, "game", "2eff3be172ab4fea3f65e637c28fce649938aa2d47be4916e66f505c17a8a536")
 packed = game.with_suffix(".zip")
 with zipfile.ZipFile(packed, "w", zipfile.ZIP_DEFLATED) as archive:
     archive.write(game, game.name)

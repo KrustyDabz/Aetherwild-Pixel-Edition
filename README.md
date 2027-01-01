@@ -2,22 +2,28 @@
 
 Aetherwild Pixel Edition is a single-player monster-taming RPG set in the Astra Region. Pick a starter, build a team and explore with a companion that turns and moves with you.
 
-**Pixel Edition · v5.7.13** | [Release and downloads](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/releases/tag/v5.7.13)
+**Pixel Edition · v5.7.23** | [Release and downloads](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/releases/tag/v5.7.23)
 
 ## Play offline
 
-1. Download the [standalone HTML](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/releases/download/v5.7.13/Aetherwild_Pixel_Edition_v5.7.13.html) or the [game ZIP](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/releases/download/v5.7.13/Aetherwild_Pixel_Edition_v5.7.13.zip). If you chose the ZIP, extract it first.
-2. Open `Aetherwild_Pixel_Edition_v5.7.13.html` in a desktop browser. The first load may take a few seconds while the browser decodes the artwork.
+1. Download the [standalone HTML](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/releases/download/v5.7.23/Aetherwild_Pixel_Edition_v5.7.23.html) or the [game ZIP](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/releases/download/v5.7.23/Aetherwild_Pixel_Edition_v5.7.23.zip). If you chose the ZIP, extract it first.
+2. Open `Aetherwild_Pixel_Edition_v5.7.23.html` in a desktop browser. The first load may take a few seconds while the browser decodes the artwork.
 3. Keep the HTML file. It includes the game and all follower graphics.
 
 **Moving a save** — Use **Export Save** in your previous game and keep a copy of the JSON file. Open the new version and choose **Import Save**. Browser storage may change when you move or rename an HTML file.
 
 ## What is in the game
 
-- Aetherwild Pixel Edition v5.7.13: 19 caves, Gilt Coil and the Battle Tower.
+- Aetherwild Pixel Edition v5.7.23: 19 caves, Gilt Coil and the Battle Tower.
 - Explore the Astra Region, tame Aetherlings and collect 10 Emblems.
 - Field Journal, Gallery, Export Save and Import Save are built in.
 - One HTML file. All code, art and sound are inside it.
+
+## Riding and flying
+
+Press **V** on a route to choose a partner and travel mode. All 201 Aetherlings have four-frame mounted animations for both trainers. Running follows your travel speed. Flying partners keep beating their wings while hovering.
+
+![Riding Nebulastag](riding.png) ![Flying with Galeowl](flying.png)
 
 ## Eight directions for every companion
 
@@ -29,4 +35,4 @@ Every Aetherling has front, back, profile and diagonal artwork for following you
 
 Download the repository source or clone it. Run `python3 build.py` from the project folder (on Windows, `py build.py`). Python 3.9 or newer is sufficient. The script joins the numbered files in `dist/`, checks their SHA-256 digest and writes the playable HTML, ZIP archive and checksums to `build/`. The numbered files belong together.
 
-[Release notes](RELEASE.md) · [Previous v5.6.17 release](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/releases/tag/v5.6.17) · [v0.1 build](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/blob/b6e1d09501d46d4ab1cddfbbb22e034b3be680ca/Aetherwild_Prism_v0.1.html)
+[Release notes](RELEASE.md) · [Previous v5.7.13 release](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/releases/tag/v5.7.13) · [v0.1 build](https://github.com/KrustyDabz/Aetherwild-Pixel-Edition/blob/b6e1d09501d46d4ab1cddfbbb22e034b3be680ca/Aetherwild_Prism_v0.1.html)
