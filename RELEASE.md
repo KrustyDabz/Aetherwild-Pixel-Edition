@@ -1,14 +1,13 @@
-## Play v5.7.23
+## Play v5.7.25 offline
 
-Download **Aetherwild_Pixel_Edition_v5.7.23.html** and open it in a desktop browser. For a smaller download, choose the ZIP and extract it first. All artwork and audio are included.
+Download **Aetherwild_Pixel_Edition_v5.7.25.html** and open it in a desktop browser. For a smaller download, choose the ZIP and extract it first. The game includes its artwork and audio.
 
-**Keep your progress.** Use **Export Save** in your previous version, keep the backup, then choose **Import Save** in v5.7.23.
+To transfer progress, use **Export Save** in your previous game. Keep a backup and choose **Import Save** on the new title screen.
 
-## Riding and flying
+## Followers and swimming
 
-- Press **V** on a route to choose a travel mode and an eligible partner.
-- Both trainers now have custom mounted artwork for all 201 Aetherlings.
-- Four-frame movement cycles include galloping, hopping, crawling, floating and flapping. Ground movement follows travel speed, and wingbeats continue while hovering.
-- Five illustrated angles plus mirrored views cover eight directions. The mount menu previews the animations.
+- All 201 Aetherlings have animated follower sprites. Their size matches their mounted appearance.
+- Both trainers have animated swimming sprites for eligible water partners.
+- Press **V** on a route to choose a travel mode and partner.
 
-The standalone HTML is about 156 MB. The first load can take a little longer. SHA256SUMS.txt contains checksums for both downloads.
+The [Android APK](https://github.com/KrustyDabz/aetherwild-mobile/releases/latest) has a separate release history.
